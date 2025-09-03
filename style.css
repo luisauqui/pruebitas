@@ -1,0 +1,82 @@
+:root{
+  --bg:#f0f0f0;
+  --text:#333;
+  --primary:#3333cc;
+  --btn:#4CAF50;
+  --btnHover:#45a049;
+}
+ @font-face {
+  /* Regular */
+@font-face{
+  font-family: "GothamRounded";
+  src: url("../fonts/Gotham Rounded Light.off") format("woff2"),
+       url("../fonts/GothamRounded-Medium.off") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* (Opcional) Bold */
+@font-face{
+  font-family: "GothamRounded";
+  src: url("../fonts/GothamRounded-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+}
+*{ box-sizing: border-box; }
+body{
+  margin:0;
+  padding:24px;
+  background-color: var(--bg);   /* gris clarito, no blanco */
+  color: var(--text);
+}
+
+h2{
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+/* Centrar y estilizar el formulario de #contacto */
+#contacto form{
+  background-color:#fff;
+  max-width:600px;
+  margin:0cap;                 /* centra */
+  padding:20px;
+  border-radius:8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+label{
+  display:block;
+  margin:12px 0 6px;
+  font-weight:600;
+}
+
+input, textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font:inherit;
+}
+
+textarea{
+  min-height:120px;
+  resize:vertical;
+}
+
+button{
+  margin-top:14px;
+  background-color: var(--btn);
+  color:#fff;
+  padding:10px 16px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button:hover{
+  background-color: var(--btnHover);
+}
